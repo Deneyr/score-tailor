@@ -19,6 +19,7 @@ Lancer `npm test` après toute modification de `app/engine.js` ou `app/i18n.js`,
 
 | Fichier | Rôle |
 |---|---|
+| `index.html` | La page, **à la racine** pour que GitHub Pages l'affiche directement. Tous ses chemins commencent par `app/` |
 | `app/engine.js` | Le moteur musical. Pur : pas de DOM, pas de réseau, pas d'horloge pour composer. Exporte `globalThis.Engine` |
 | `app/app.js` | L'interface : état, lecture audio, vues, actions |
 | `app/i18n.js` | Français vers anglais, plus les noms du moteur et les synonymes anglais |
@@ -50,6 +51,7 @@ Les arrangements des utilisateurs sont enregistrés dans leur navigateur sous fo
 - Dans la page, un ancien état est mis à niveau à l'ouverture (`open` dans `app.js`), et l'arrangement d'avant est gardé dans « Versions ».
 - Le projet s’appelait « Atelier de motifs ». `README.md` (anglais) et `README.fr.md` (français) disent la même chose : modifier les deux ensemble.
 - Le code est sous licence MIT, mais pas les musiques de `examples/` ni `app/demos.js` (tous droits réservés).
+- Ne pas remplacer les mp3 de `app/samples/` sans vraie raison : chaque version ajoute environ 50 Mo à l'historique. Pas de Git LFS, incompatible avec GitHub Pages.
 - Ne jamais renommer les clés de `localStorage` : `atelier-motifs-1` et `atelier-ui`.
 
 ## Recettes

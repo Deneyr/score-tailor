@@ -4,6 +4,7 @@ Noter ici tout changement visible, et toute mise à jour assumée de `tests/gold
 
 ## À venir
 
+- `index.html` est à la racine : GitHub Pages affiche l’outil directement depuis la branche. Message clair quand la page est ouverte d’un double-clic, ce qui bloque les sons.
 - Code sous licence MIT. Les musiques d’exemple restent réservées.
 - Le projet s’appelle maintenant Score-Tailor. README en anglais, version française dans `README.fr.md`.
 - Arrangements anciens : choisir une carte d’ambiance s’affiche au clic (une erreur empêchait l’écran de se rafraîchir). Une erreur de calcul ne laisse plus jamais l’écran en retard.

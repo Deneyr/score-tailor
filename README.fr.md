@@ -45,7 +45,11 @@ npm run test:ui                    # parcours dans un vrai navigateur
 - [docs/DECISIONS.md](docs/DECISIONS.md) : pourquoi c'est fait ainsi.
 - [docs/FEUILLE-DE-ROUTE.md](docs/FEUILLE-DE-ROUTE.md) : la suite.
 
-Pour héberger l'outil, `npm run pack` prépare un dossier `dist/` entièrement statique.
+## Mettre en ligne
+
+Avec GitHub Pages : dans **Settings > Pages**, choisis **Deploy from a branch**, puis la branche `main` et le dossier `/ (root)`. Le site se met à jour après chaque envoi. Il est public, et les motifs d'exemple qu'il contient aussi.
+
+Ailleurs : `npm run pack` prépare un dossier `dist/` entièrement statique, prêt à envoyer.
 
 ## Droits
 

@@ -49,7 +49,11 @@ The code comments and the documents below are in French.
 - [docs/DECISIONS.md](docs/DECISIONS.md): why it is built this way.
 - [docs/FEUILLE-DE-ROUTE.md](docs/FEUILLE-DE-ROUTE.md): what comes next.
 
-To host the tool, `npm run pack` builds a fully static `dist/` folder.
+## Putting it online
+
+With GitHub Pages: in **Settings > Pages**, choose **Deploy from a branch**, then the `main` branch and the `/ (root)` folder. The site updates itself after every push. It is public, and so are the example motifs it contains.
+
+Anywhere else: `npm run pack` builds a fully static `dist/` folder, ready to upload.
 
 ## Rights
 

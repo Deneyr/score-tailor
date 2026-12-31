@@ -266,6 +266,7 @@ Boucler=Loop
 Brusque=Sudden
 Caler sur la grille=Snap to grid
 Calme puis explosion=Calm, then explosion
+Page ouverte d’un double-clic : le navigateur bloque les sons. Lance « npm start », puis ouvre l’adresse affichée.=Page opened by double-click: the browser blocks the sounds. Run “npm start”, then open the address it shows.
 Certains sons n’ont pas pu être chargés : un son simple les remplace à l’écoute.=Some sounds could not be loaded: a simple tone replaces them during playback.
 Ce fichier dépasse 2 Mo : est-ce bien un MIDI ?=This file is over 2 MB: is it really a MIDI file?
 Cette partie ne change plus quand tu relances ou bouges une courbe.=This section no longer changes when you regenerate or move a curve.

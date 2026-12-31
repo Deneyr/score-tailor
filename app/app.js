@@ -53,8 +53,8 @@ function audio(){if(ac)return;ac=new (window.AudioContext||webkitAudioContext)()
 let hold=null,hw=0,hat;const S=()=>hold||A(),fly={};
 const lack=ts=>[...new Set(ts.flatMap(t=>[...new Set(t.notes.map(n=>fileOf(t,n)))]))].filter(k=>bufs[k]===undefined);
 async function load(ts,mute){const need=lack(ts),say_=mute?()=>{}:say;let n=0;if(!need.length)return;say_(`Chargement des instruments : 0 sur ${need.length}`);
- await Promise.all(need.map(async k=>{await(fly[k]||=(async()=>{try{const r=await fetch(`samples/${k}.mp3`);if(!r.ok)throw 0;bufs[k]=await ac.decodeAudioData(await r.arrayBuffer())}catch(e){bufs[k]=null}})());say_(`Chargement des instruments : ${++n} sur ${need.length}`)}));
- say_(need.some(k=>!bufs[k])?'Certains sons n’ont pas pu être chargés : un son simple les remplace à l’écoute.':'')}
+ await Promise.all(need.map(async k=>{await(fly[k]||=(async()=>{try{const r=await fetch(`app/samples/${k}.mp3`);if(!r.ok)throw 0;bufs[k]=await ac.decodeAudioData(await r.arrayBuffer())}catch(e){bufs[k]=null}})());say_(`Chargement des instruments : ${++n} sur ${need.length}`)}));
+ say_(need.some(k=>!bufs[k])?location.protocol==='file:'?'Page ouverte d’un double-clic : le navigateur bloque les sons. Lance « npm start », puis ouvre l’adresse affichée.':'Certains sons n’ont pas pu être chargés : un son simple les remplace à l’écoute.':'')}
 function mix(dl=0,tau=.02){if(!ac)return;const a=S(),X=!!a.mix,T=ac.currentTime,o=a.tracks.some(t=>t.solo);pre.gain.setTargetAtTime(X?a.gain:1,T,.05);master.threshold.setValueAtTime(X?-9:-14,T);master.ratio.setValueAtTime(X?2:3,T);low.frequency.setValueAtTime(X?220:10,T);
  for(const t of a.tracks){const g=gains[t.id]||=(()=>{const g=ac.createGain(),x=g.x=ac.createGain(),r=g.r=ac.createGain();g.connect(x);if(ac.createStereoPanner){g.p=ac.createStereoPanner();x.connect(g.p).connect(pre)}else x.connect(pre);x.connect(r).connect(wet);return g})();
   if(dl)g.gain.cancelScheduledValues(T+.001);g.gain.setTargetAtTime((o?t.solo:!t.mute)?(t.vol/127)**(X?2:1.6):0,T+dl,tau);g.r.gain.setTargetAtTime(t.rev===undefined?1:t.rev/50,T,.02);if(g.p)g.p.pan.setTargetAtTime(((t.pan??64)-64)/63,T,.02)}ride()}
