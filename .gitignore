@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.corpus/
+test-results/
+playwright-report/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
+.env*
+.claude/settings.local.json
+CLAUDE.local.md

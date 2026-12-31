@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Score-Tailor</title>
+<meta name="description" content="Studio d'arrangement MIDI pour musique de jeu vidéo : on part d'un motif et la page construit autour un morceau complet. Frise graduée en secondes et en mesures, courbes d'intensité et d'audace à tirer à la main, ambiances qui changent au fil du temps, comparaison de variantes et export MIDI. Interface claire ou sombre, bleu canard et orange, proche d'un petit séquenceur.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="app.css">
+<script>{const r=document.documentElement,q=matchMedia('(prefers-color-scheme:dark)');window.uiPref=(()=>{try{return JSON.parse(localStorage.getItem('atelier-ui'))||{}}catch(e){return{}}})();window.setTheme=()=>{const h=r.dataset.theme,t=uiPref.theme||(h==='dark'||h==='light'?h:q.matches?'dark':'light');if(r.dataset.ui!==t)r.dataset.ui=t;return t};setTheme();q.addEventListener('change',()=>{setTheme();window.repaint?.()});new MutationObserver(()=>{setTheme();window.repaint?.()}).observe(r,{attributes:true,attributeFilter:['data-theme']})}</script>
+</head><body>
+<div id="app"><header id="hdr"></header><div id="msg" role="status"></div>
+<div id="body"><main id="main" tabindex="-1"></main><aside id="side" aria-label="Réglages"></aside></div><div id="toast" role="status"></div></div>
+<script src="demos.js"></script>
+<script src="loudness.js"></script>
+<script src="engine.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body></html>

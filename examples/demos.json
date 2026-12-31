@@ -1,0 +1,14 @@
+[
+  {"name":"Legend","tags":{"lyrique":2,"revelation":1},"preset":{"blocks":[{"s":0,"len":9},{"s":18,"len":4},{"s":22,"len":4}],"order":[0,0,1,2,2]},"file":"Legend.mid"},
+  {"name":"testDrac","tags":{"triste":1,"mystere":1},"preset":{"blocks":[{"s":1,"len":4},{"s":5,"len":2},{"s":7,"len":3}],"order":[0,1,2,1,2]},"file":"testDrac.mid"},
+  {"name":"ouverture","tags":{"mystere":1,"tendu":1},"preset":{"key":{"t":4,"minor":true},"roles":["ost","chords","theme","theme","theme"],"blocks":[{"s":0,"len":5},{"s":5,"len":5},{"s":10,"len":3},{"s":13,"len":8}],"order":[0,1,2,3]},"file":"ouverture.mid"},
+  {"name":"lullaby","tags":{"mystere":1,"tendre":1},"file":"lullaby.mid"},
+  {"name":"rise_of_machine","tags":{"tendu":1,"espace":1},"file":"rise_of_machine.mid"},
+  {"name":"Szadek_theme","tags":{"tendu":2,"solennel":1},"file":"Szadek_theme.mid"},
+  {"name":"Garden","tags":{"paisible":1},"file":"Garden.mid"},
+  {"name":"orgue","tags":{"sanctuaire":2,"solennel":1},"file":"orgue.mid"},
+  {"name":"A noble thief","tags":{"tendre":2,"denouement":1},"file":"A_noble_thief.mid"},
+  {"name":"Boug Andine","tags":{"paisible":2,"solennel":1,"espoir":1},"file":"Boug_Andine.mid"},
+  {"name":"route 1","tags":{"exploration":2,"candeur":2},"file":"route_1.mid"},
+  {"name":"Town","tags":{"candeur":1,"exploration":1,"moderne":1},"file":"Town.mid"}
+]

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.mid binary
+*.mp3 binary
+*.woff2 binary
+app/demos.js linguist-generated
+app/loudness.js linguist-generated
+tests/golden.json linguist-generated
+package-lock.json linguist-generated

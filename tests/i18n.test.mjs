@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+import { E } from './engine.mjs';
+const require = createRequire(import.meta.url);
+globalThis.window = globalThis; globalThis.MutationObserver = class { observe() {} disconnect() {} }; globalThis.document = { documentElement: {}, body: { nodeType: 0 } };
+require('../app/i18n.js'); const I = globalThis.I18N, fr = Object.fromEntries(Object.entries(E.TAGS).map(([k, v]) => [k, v.n]));
+I.bind({}); I.set('en');
+test('une traduction n’est jamais retraduite', () => assert.deepEqual(Object.values(I.EN).filter(x => I.t(x) !== x), []));
+test('toutes les cartes ont un nom anglais', () => { const same = new Set(['combat', 'action', 'village', 'exploration', 'boss', 'jungle', 'volcan', 'port', 'plaine', 'casino', 'prison', 'alien', 'steampunk', 'tribal', 'baroque', 'jazz', 'noir', 'lofi', 'rock', 'synthwave', 'western', 'pirate', 'sacrifice']); assert.deepEqual(Object.keys(fr).filter(k => E.TAGS[k].n === fr[k] && !same.has(k)), []); });
+test('décrire une scène en anglais', () => assert.deepEqual(Object.keys(E.readText(I.read('a sad foggy forest without battle')).tags).sort(), ['foret', 'mystere', 'triste']));
+test('retour au français', () => { I.set('fr'); assert.equal(E.TAGS.foret.n, fr.foret); });

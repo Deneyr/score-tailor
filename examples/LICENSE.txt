@@ -1,0 +1,12 @@
+The music in this folder, also embedded in app/demos.js, is NOT covered by the
+MIT license of the project.
+
+Copyright (c) 2026 the composer. All rights reserved.
+It is included only so that the tool can be tried and tested. Do not reuse it
+in another project without the composer's permission.
+
+----
+
+Les musiques de ce dossier, reprises dans app/demos.js, ne sont PAS couvertes
+par la licence MIT du projet. Tous droits réservés. Elles servent uniquement à
+essayer et à tester l'outil : ne pas les réutiliser sans l'accord du compositeur.
